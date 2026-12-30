@@ -1,0 +1,22 @@
+Hãy tạo một ứng dụng Android tên "Sổ Deadline" giúp sinh viên quản lý hạn nộp bài.
+
+CÔNG NGHỆ
+- Kotlin, Jetpack Compose, Material 3; dự án Gradle đầy đủ, mở và biên dịch được bằng Android Studio.
+- minSdk 26. Chạy hoàn toàn offline, không đăng nhập, không API, không cần API key.
+- Lưu dữ liệu bằng SharedPreferences (chuỗi JSON). Không dùng Room hay thư viện bên ngoài.
+
+CHỨC NĂNG
+1. Thêm bài tập: tên bài (bắt buộc), môn học, ngày và giờ hạn nộp (dùng DatePicker, TimePicker), mức ưu tiên Thấp/Vừa/Cao.
+2. Danh sách sắp xếp theo hạn gần nhất, hiện thời gian còn lại.
+3. Đánh dấu hoàn thành, sửa, xóa (có hộp thoại xác nhận).
+4. Lọc: Tất cả / Chưa xong / Đã xong / Quá hạn.
+5. Đầu màn hình hiện số bài chưa xong và số bài quá hạn.
+
+GIAO DIỆN
+- Tiếng Việt, hỗ trợ chế độ sáng và tối.
+- Thẻ quá hạn viền đỏ, còn dưới 24 giờ viền cam, đã xong chữ mờ và gạch ngang.
+- Nút + nổi để thêm bài; có màn hình trống kèm hướng dẫn.
+
+YÊU CẦU KHÁC
+- Không crash khi để trống dữ liệu hoặc xoay màn hình.
+- Tạo file README.md gồm: tên ứng dụng, ý tưởng, chức năng chính, cách biên dịch, tác giả: Lê Đỗ Hoàng Thiện, MSSV K234480106068, lớp K59KTP.

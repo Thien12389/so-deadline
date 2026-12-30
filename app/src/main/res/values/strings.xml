@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sổ Deadline</string>
+    <string name="app_subtitle">Quản lý hạn nộp bài tập</string>
+
+    <!-- Summary -->
+    <string name="stat_pending">Chưa xong</string>
+    <string name="stat_overdue">Quá hạn</string>
+    <string name="stat_completed_progress">Đã hoàn thành %1$d/%2$d bài tập</string>
+
+    <!-- Filters -->
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_pending">Chưa xong</string>
+    <string name="filter_completed">Đã xong</string>
+    <string name="filter_overdue">Quá hạn</string>
+
+    <!-- Priority -->
+    <string name="priority_label">Mức ưu tiên</string>
+    <string name="priority_low">Thấp</string>
+    <string name="priority_medium">Vừa</string>
+    <string name="priority_high">Cao</string>
+
+    <!-- Actions -->
+    <string name="action_add">Thêm bài tập</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_save">Lưu bài tập</string>
+    <string name="action_update">Cập nhật</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_confirm_delete">Xác nhận xóa</string>
+    <string name="action_toggle_theme">Chuyển giao diện sáng / tối</string>
+    <string name="action_mark_done">Đánh dấu đã hoàn thành</string>
+    <string name="action_mark_undone">Đánh dấu chưa hoàn thành</string>
+    <string name="action_pick_date">Chọn ngày hạn nộp</string>
+    <string name="action_pick_time">Chọn giờ hạn nộp</string>
+    <string name="action_ok">Chọn</string>
+    <string name="action_switch_time_input">Chuyển kiểu nhập giờ</string>
+
+    <!-- Editor -->
+    <string name="editor_title_add">Thêm bài tập mới</string>
+    <string name="editor_title_edit">Chỉnh sửa bài tập</string>
+    <string name="field_title_label">Tên bài tập *</string>
+    <string name="field_title_placeholder">VD: Báo cáo đồ án cuối kỳ</string>
+    <string name="field_title_error">Vui lòng nhập tên bài tập</string>
+    <string name="field_subject_label">Môn học</string>
+    <string name="field_subject_placeholder">VD: Lập trình Android</string>
+    <string name="field_deadline_label">Hạn nộp</string>
+    <string name="field_date_label">Ngày</string>
+    <string name="field_time_label">Giờ</string>
+    <string name="subject_unspecified">Chưa ghi môn học</string>
+    <string name="time_picker_title">Chọn giờ hạn nộp</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_dialog_title">Xóa bài tập?</string>
+    <string name="delete_dialog_message">Bạn có chắc muốn xóa \"%1$s\"? Bạn vẫn có thể hoàn tác ngay sau khi xóa.</string>
+
+    <!-- Empty states -->
+    <string name="empty_all_title">Chưa có bài tập nào</string>
+    <string name="empty_all_desc">Nhấn nút + ở góc dưới bên phải để thêm hạn nộp bài đầu tiên và không bỏ lỡ deadline nào nhé!</string>
+    <string name="empty_pending_title">Không có bài chưa xong</string>
+    <string name="empty_pending_desc">Bạn đã hoàn thành hết tất cả bài tập hiện có. Thật tuyệt vời!</string>
+    <string name="empty_completed_title">Chưa có bài đã xong</string>
+    <string name="empty_completed_desc">Chạm vào ô tròn bên trái mỗi bài tập để đánh dấu hoàn thành.</string>
+    <string name="empty_overdue_title">Không có bài quá hạn</string>
+    <string name="empty_overdue_desc">Bạn đang kiểm soát tiến độ học tập rất tốt. Hãy tiếp tục duy trì nhé!</string>
+
+    <!-- Status & Snackbar -->
+    <string name="status_completed">Đã hoàn thành</string>
+    <string name="status_due_now">Đến hạn ngay bây giờ</string>
+    <string name="status_overdue_prefix">Quá hạn %1$s</string>
+    <string name="status_remaining_prefix">Còn %1$s</string>
+    <string name="snackbar_added">Đã thêm bài tập mới</string>
+    <string name="snackbar_updated">Đã cập nhật bài tập</string>
+    <string name="snackbar_deleted">Đã xóa \"%1$s\"</string>
+    <string name="snackbar_completed">Đã hoàn thành \"%1$s\"</string>
+    <string name="snackbar_reopened">Đã mở lại \"%1$s\"</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_app_logo">Biểu tượng Sổ Deadline</string>
+    <string name="cd_filter_icon">Bộ lọc</string>
+    <string name="cd_subject_icon">Môn học</string>
+    <string name="cd_calendar_icon">Ngày hạn nộp</string>
+    <string name="cd_clock_icon">Giờ hạn nộp</string>
+    <string name="cd_empty_illustration">Minh họa sổ tay</string>
+</resources>
